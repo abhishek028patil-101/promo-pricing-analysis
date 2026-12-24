@@ -3,6 +3,10 @@
 ### Revenue growth management for an FMCG brand
 
 **Slides:** [Which promotions pay? (PDF, 7 slides)](deck/which-promotions-pay.pdf)
+## Dashboard 
+
+<img width="1446" height="818" alt="Screenshot 2026-12-24 at 23 53 47" src="https://github.com/user-attachments/assets/da819887-46e4-4275-b46d-a9e1507cfee4" />
+
 
 > **Business question:** which promotions bring in new sales, and which only discount sales that would have happened anyway, or take them from the brand's other products?
 
