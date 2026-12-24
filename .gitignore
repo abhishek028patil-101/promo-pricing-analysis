@@ -1,0 +1,15 @@
+# data: not ours to redistribute, see data/raw/dunnhumby/README.md
+data/raw/dunnhumby/*
+!data/raw/dunnhumby/README.md
+data/processed/*
+!data/processed/.gitkeep
+dashboard/data/*.csv
+dashboard/promo_scorecard.xlsx
+# simulated test runs
+simulated/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store

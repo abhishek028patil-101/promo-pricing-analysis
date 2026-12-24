@@ -1,0 +1,50 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-24T22:40:46Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Which promotions pay?",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "method",
+  "seen",
+  "depth",
+  "category",
+  "recs",
+  "limits"
+ ],
+ "sections": {
+  "s1": {
+   "description": "The question and how it was answered",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Three findings from three years of supermarket sales",
+   "start": "seen"
+  },
+  "s3": {
+   "description": "What to do, and what the data can’t say",
+   "start": "recs"
+  }
+ },
+ "faces": {
+  "space-grotesk": {
+   "family": "Space Grotesk",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+  },
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+  }
+ },
+ "designSystems": []
+}
